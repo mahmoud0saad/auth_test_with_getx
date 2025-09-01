@@ -1,0 +1,1 @@
+export 'package:user_get_it/infrastructure/navigation/bindings/controllers/home.controller.binding.dart'; 
